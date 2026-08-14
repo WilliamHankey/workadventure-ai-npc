@@ -1,0 +1,25 @@
+{
+  "name": "@workadventure/bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Headless in-world player/NPC client for WorkAdventure (Hermes-powered)",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@workadventure/messages": "1.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.7"
+  }
+}

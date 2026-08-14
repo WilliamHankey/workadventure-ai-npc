@@ -1,0 +1,25 @@
+port: 7880
+rtc:
+    udp_port: 7881
+    tcp_port: 7881
+    use_external_ip: false
+    # The browser (and host-side voice agent) runs on the same Windows host as
+    # docker desktop. Publishing the UDP/TCP port to 127.0.0.1 and enabling the
+    # loopback candidate lets the browser reach the media stream without
+    # LiveKit trying to advertise its unreachable internal docker IP.
+    enable_loopback_candidate: true
+#room:
+#    enabled_codecs:
+#        - mime: audio/opus
+#        - mime: video/h264
+redis:
+    address: redis:6379
+    username: ""
+    password: ""
+    db: 2
+keys:
+    devkey: 12345678901234567890123456789012
+logging:
+  json: false
+  #level: debug
+  level: info
